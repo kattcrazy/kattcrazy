@@ -41,11 +41,6 @@ If you want to adopt a project, get in touch with me [here](https://summersketch
 <br>Use the Tuya API to connect your Tuya devices that are marked as unsupported in the core Tuya intergration
 <br>Hoping to eventually phase this out and encourage users to contribute Tuya quirks to the whole of HA instead of having their device work just for them
 
-##  Maintaining for my use only
-**🟧🏠 Homeserver Ollama AI Router**
-
-**🟧📱 Smoothly POS**
-
 ## Cancelled - on Github as inspiration for others
 **🟥📱 [TimeToPay](https://github.com/kattcrazy/TimeToPay)**
 <br>Automatically turn on NFC when your choice of wallet app is opened
