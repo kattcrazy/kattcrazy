@@ -45,7 +45,4 @@ If you want to adopt a project, get in touch with me [here](https://summersketch
 **🟥📱 [TimeToPay](https://github.com/kattcrazy/TimeToPay)**
 <br>Automatically turn on NFC when your choice of wallet app is opened
 
-## Must make this at some point!
-Projects that I love aren't on here 😉 I'll keep them secret until I make them!
-
 
